@@ -1,0 +1,7 @@
+flask
+plotly
+dash
+dash-bootstrap-components
+prometheus-client
+requests
+pyyaml

@@ -1,0 +1,16 @@
+{
+  "sql_injection": [
+    "' OR '1'='1",
+    "'; DROP TABLE",
+    "UNION SELECT"
+  ],
+  "xss": [
+    "<script>",
+    "alert(",
+    "onerror="
+  ],
+  "errors": [
+    "Traceback",
+    "Exception"
+  ]
+}
